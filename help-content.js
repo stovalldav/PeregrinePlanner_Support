@@ -17,7 +17,11 @@ window.HELP_CONTENT = {
     },
     {
       "title": "Keep your records on the Log tab",
-      "body": "The Log tab opens on your trip list; the title menu switches between Trips, Trip Map, Life List, State Birds, Big Month, and Photos. The ••• button at the top-left holds Behaviors, Migration, and Tell Your Story."
+      "body": "The Log tab opens on your trip list, with the trip you're on now first. The row of buttons across the top switches between Trips, Map, Life List, State, Big Month, Photos, Behaviors, Migration, and Stories. The + button starts a trip, adds a bird, or imports trips."
+    },
+    {
+      "title": "While you're out birding",
+      "body": "Once you tap “Start Trip”, a Now birding bar sits above the tab bar on every tab: the trip, the stop you're at, how many species and how long. Tap it to open the trip, + Bird to add one to the stop you're at, or the microphone to start Sound ID. Sound ID keeps listening when you switch to Photo, Ask or another tab; only AR, which uses the microphone itself, ends it. The phone taps once for each bird logged and twice for a lifer. Deleting a trip, adding birds and saving a Sound ID session show a short notice with Undo instead of asking first."
     },
     {
       "title": "Learn and take on challenges",
@@ -65,7 +69,7 @@ window.HELP_CONTENT = {
         "Video in AR: tap the video button in the bottom bar to start a clip and tap it again to stop (the timer shows while it records). Photos and identification keep working while it records, and the lens picker is locked until you stop. Clips have no sound — AR never takes the iPhone microphone, so Merlin keeps listening. When you save the session, a clip goes to the bird you identified while it was recording (it plays from that bird in the trip); a clip with no bird goes to the Photos app. With a Linked Phone, clips also go to the Home phone. The share button exports clips along with photos.",
         "Export AR photos with the share button next to Discard (every photo in the session), the share button on a “Needs ID” photo, or the share button on any full-size photo in a trip or the Gallery — Save to Photos, AirDrop, Files, and so on. Save Session works even with photos still in “Needs ID”: the identified birds go into the trip, and the unidentified photos are saved to your Photos app.",
         "Ask (AI Bird ID Assistant): a conversational assistant for identification questions, comparisons, habitat, and behavior — “What does a Cardinal look like?”, “How do I tell Cooper's Hawk from Sharp-shinned Hawk?” It remembers the conversation, so a follow-up like “what about its habitat?” works, and it can check your own trip logs (“Have I seen a Painted Bunting?”). Answers show a photo card for each bird they’re about, both birds side by side for a comparison — tap one for the full bird card. On Apple Intelligence-capable devices answers are more natural and tagged “Enhanced by Apple Intelligence”; otherwise it uses the app's built-in bird database.",
-        "Behavior and migration observations are recorded on the Log tab (the ••• menu → Behaviors / Migration), not here — see “Behavior Logging” and “Migration Tracking” below."
+        "Behavior and migration observations are recorded on the Log tab (the Behaviors and Migration buttons at the top), not here — see “Behavior Logging” and “Migration Tracking” below."
       ]
     },
     {
@@ -106,8 +110,8 @@ window.HELP_CONTENT = {
         "Camera nodes — capture mode: from the Camera screen, set each node to Auto (it photographs a bird on its own when its audio / motion detection fires) or Manual only. “Take Photo Now” works in either mode.",
         "Camera nodes — video: Start / Stop Video from the Camera screen. Recording runs on the node itself and keeps going even if you leave the screen.",
         "Camera nodes — Live Preview: a rough live image for confirming a camera is aimed and focused while you physically set it up. It is not smooth video, and it is unavailable while the node is recording.",
-        "Camera Node Captures (photo inbox): auto-captured photos wait here for review. For each one, Save adds it to a trip with the on-device species guess, “Not a Bird” routes it into a Tell Your Story journal instead, and Discard deletes it. To put several captures into one trip — an existing one or a new one, at a stop you choose — use Trips › Import Trip › “Import from Inbox”.",
-        "Camera Node Videos (video inbox): recorded clips wait here — play a clip inline, share it out through the iOS share sheet, or Save it into a trip as a sighting you identify yourself (no automatic species ID runs on video). Trips › Import Trip › “Import from Inbox” adds clips to a trip you choose.",
+        "Camera Node Captures (photo inbox): auto-captured photos wait here for review. For each one, Save adds it to a trip with the on-device species guess, “Not a Bird” routes it into a Tell Your Story journal instead, and Discard deletes it. To put several captures into one trip — an existing one or a new one, at a stop you choose — use Trips › + › “Import from Inbox”.",
+        "Camera Node Videos (video inbox): recorded clips wait here — play a clip inline, share it out through the iOS share sheet, or Save it into a trip as a sighting you identify yourself (no automatic species ID runs on video). Trips › + › “Import from Inbox” adds clips to a trip you choose.",
         "Field Debug (Mic Array tab > Fleet > Field Debug): turn on remote logging per node and watch a live tail of what each node reports, filter or search the lines, and share the full or filtered log out of the app. It also shows per-node AI classify latency once the Sound detection model has been loaded."
       ]
     },
@@ -224,7 +228,7 @@ window.HELP_CONTENT = {
         "AR camera birds go as soon as they're identified, with their first photo; the rest of the photos follow when you save the session. Tapping a bird away, or discarding the session, takes it back off the Home phone. Prefer them only on save? Turn off “Send AR camera birds as they're identified” on the Sender.",
         "On the Home phone they're logged into the trip you're logging (Start Trip, or “I'm here” on a stop), at the current stop, with the time they were actually found and a note saying which phone found them. A bird already on the checklist isn't added twice, so Home can keep running its own Sound ID. When both phones find the same bird, its notes start with a line saying so — e.g. “Identified on both phones: Sound ID on Trip iPhone (Home) and AR camera on Camera iPhone”.",
         "Each new bird from the Sender notifies you on the Home phone (with the screen locked too) and pops up on the Scope Display like Home's own Sound ID detections, with the Sender's name as the source. Either can be turned off under “When a bird arrives” on the Home phone.",
-        "If no trip is being logged on Home, arrivals wait under “From linked phone” in the same settings screen — choose a trip and tap “Add all to this trip”, or delete them. To pick which birds and where they go, use Trips › Import Trip › “Import from Inbox”: tick the birds, choose any trip (the one from that day is suggested) or a new trip, and a stop — by default each bird goes to the stop you were at when it was found. When you save a Sound ID session on Home, the inbox birds the other phone found during it (from 2 minutes before it started to 2 minutes after it ended) go into the same trip automatically — turn off “Add to a saved Sound ID session” if you'd rather add them yourself.",
+        "If no trip is being logged on Home, arrivals wait under “From linked phone” in the same settings screen — choose a trip and tap “Add all to this trip”, or delete them. To pick which birds and where they go, use Trips › + › “Import from Inbox”: tick the birds, choose any trip (the one from that day is suggested) or a new trip, and a stop — by default each bird goes to the stop you were at when it was found. When you save a Sound ID session on Home, the inbox birds the other phone found during it (from 2 minutes before it started to 2 minutes after it ended) go into the same trip automatically — turn off “Add to a saved Sound ID session” if you'd rather add them yourself.",
         "If the Sender discards birds — a Bird Sounds or AR camera session, or an AR bird tapped away — they're removed from Home too, whether they were logged into a trip or waiting in the inbox. To keep them on Home instead, set “If the other phone discards birds” to “Keep them here” on the Home phone.",
         "The phones connect directly over Wi-Fi/Bluetooth — no Wi-Fi network, hotspot or internet needed — within roughly 30–100 m. A status pill on the Bird Sounds and Bird Image Detection screens shows whether they're linked and how many are waiting to send.",
         "If the link drops — out of range, or iOS pausing the app in the background — nothing is lost: the Sender keeps everything until Home confirms it, and catches up as soon as the phones are back in touch with the app open (“Send now” resends straight away)."
@@ -235,7 +239,7 @@ window.HELP_CONTENT = {
       "description": "Records the GPS path you actually walk during a trip, separate from the stops you log.",
       "details": [
         "Recording starts automatically when you tap “Start Trip” on a saved trip and stops when you tap “Finish Trip”.",
-        "View it afterward from the trip's detail screen via “View Trip Trail” — your path is drawn as a line, and any fleet nodes that were reporting a position during the trip appear as pins where they were placed.",
+        "View it afterward from the trip's detail screen: ⋯ menu › Trip Trail — your path is drawn as a line, and any fleet nodes that were reporting a position during the trip appear as pins where they were placed.",
         "This is per-trip and distinct from Log > Trip Map, which plots your logged locations across every trip."
       ]
     },
@@ -271,7 +275,7 @@ window.HELP_CONTENT = {
         "Learn — guided activities and challenges.",
         "Plan — notable birds near you, recent reports, and trip planning.",
         "Identify — Sound, Photo, AR, and Ask identification tools on one screen.",
-        "Log — Trip Logs, Trip Map, Life List, State Birds, Big Month, and Photos via the title menu; Behaviors, Migration, and Tell Your Story via the ••• button.",
+        "Log — Trips, Map, Life List, State, Big Month, Photos, Behaviors, Migration, and Stories, from the row of buttons at the top.",
         "Mic Array — only visible when “Enable Mic Array Integration” is on in Settings; three segments (Fleet, Map, Camera) bring the directional mic array, the fleet, and the camera nodes together.",
         "Gear button (every tab, top-right) — Settings and this Help & Info screen."
       ]
@@ -280,7 +284,7 @@ window.HELP_CONTENT = {
       "title": "Trip Map",
       "description": "A visual overview of your birding trips on an interactive map, showing only locations where you've actually logged sightings.",
       "details": [
-        "On the Log tab, choose Trip Map from the title menu and load the map to see your logged locations as markers.",
+        "On the Log tab, tap Map at the top and load the map to see your logged locations as markers.",
         "Each marker shows the location name and how many birds were logged there.",
         "Tap a trip in the list below the map to highlight just that trip's locations."
       ]
@@ -292,18 +296,18 @@ window.HELP_CONTENT = {
         "Tap any saved trip to view its details and check off birds as you see them.",
         "Add notes, counts, and photos to any sighting.",
         "Editing photos: open any trip photo full size (in the trip or in Photos) and tap the sliders button. Rotate turns it a quarter at a time; Light has Auto plus Brightness, Contrast, Shadows and Highlights; Crop has Free, Square and Original shapes — drag the corners or the box. Pinch to zoom in and drag to look around while you edit. Save keeps the photo's date and location, and “Revert to Original” undoes every edit. Full-size photos also pinch to zoom (double-tap for 2.5×). To remove a photo, open it full size and tap the trash button — it is deleted from the trip and from your iPhone. Videos have the same trash button in their player, beside Share. A “Needs ID” photo in AR and a photo in Bird Image Detection have “Edit Photo…” on their correction screen.",
-        "Use the “Add Sighting” flow to log birds outside of planned trips — pick a location on the map, name it, and save.",
+        "Adding a bird: tap + Bird on the Now birding bar, Add Bird on the trip, or + › Add Bird Sighting on the Trips screen. While a trip is being logged, the bird goes to the stop you're at. Otherwise it's saved as a new trip at your current location — tap Change to pick a spot on the map instead. A notice with Undo confirms it.",
         "Mark a trip complete when you've finished it; completed sightings roll up into your Life List automatically.",
         "Logging Sound ID into a trip: tapping “Start Trip” on a saved trip (or “I'm here…” at one of its stops) makes it the trip being logged — one trip at a time. Its “On This Trip” section shows where you are now. While it's being logged, Bird Sounds detection checks off that trip's target birds as it hears them (and adds any other bird it hears) at your current location, instead of starting a separate trip; “Incorrect” on a detection undoes exactly that entry. If another trip is being logged, tap “Log Sound ID to this trip” to switch. “Finish Trip” stops it.",
         "Moving between locations: when you reach a planned stop, tap “I'm here…” (or the one-tap “You're near … — I'm here” suggestion that appears within about 400 m of a stop). For somewhere that isn't on the plan, tap “I've moved to a new location…” — on the trip or on the Sound ID screen — and pick a nearby eBird hotspot (within 5 km, nearest first), one of the trip's stops, or “Use where I'm standing” under a name you type. Each location gets its own checklist; birds already seen earlier on the trip are flagged as such.",
         "Birding Mode: on the trip screen, pick how you're birding — Walking, Driving, Blind, Tower / hawk watch, Night listening or Incidental. It sets the eBird protocol on export (Walking and Driving are Traveling, Blind, Tower and Night listening are Stationary). Each stop header shows when you arrived and left and has its own mode menu (“Same as trip” by default), so a walk can include a stop in a blind.",
         "Effort is measured, not guessed: each stop's start time and duration come from when you arrived and left, and Traveling distance comes from your own trip trail (not the nodes'). A Traveling stop that moved less than 30 m goes out as Stationary.",
         "Split Long Drives (Settings › App Settings, on by default): in Driving mode a new stop starts every 8 km (“Drive (time)”), or when you've parked for 5 minutes after driving at least half a kilometre (“Parked (time)”), so each piece is its own eBird checklist.",
-        "Checklist Details: opens when you tap Finish Trip, or from “Checklist Details…” under Birding Mode. Set “I reported every species I could identify” (off by default when every bird came from Sound ID) and the number of observers (your two linked phones count as one). It also lists what eBird would flag — a Traveling count over 8 km, a checklist of 24 hours or more, or a Stationary count that drifted more than 50 m, with a one-tap “Switch to Walking”.",
+        "Checklist Details: opens when you tap Finish Trip, or from “Checklist Details…” under the trip's Details. Set “I reported every species I could identify” (off by default when every bird came from Sound ID) and the number of observers (your two linked phones count as one). It also lists what eBird would flag — a Traveling count over 8 km, a checklist of 24 hours or more, or a Stationary count that drifted more than 50 m, with a one-tap “Switch to Walking”.",
         "Counts and breeding codes: a bird's count can go down to X (present, not counted). Breeding Code on each seen bird offers eBird's codes (tap the code, or None, at the right of the row); eBird's import has no breeding column, so the code is written into the species comment — set it on eBird after uploading.",
         "Use the search bar at the top of Trip Logs to quickly find a trip by name, location, or species seen.",
         "Each stop lists its birds A to Z. If the same bird is listed twice at a stop (say, logged by voice and again from a photo), opening the trip combines them into one entry: every photo, recording and video is kept, notes are joined, and the larger count is kept rather than adding the two. Subspecies such as “Dark-eyed Junco (Oregon)” stay separate from the species.",
-        "Birds on the wrong trip: open the trip they're on and tap “Move Birds to Another Trip”. Check the birds to move (or Select All for a stop), choose the trip they belong on, and tap Move. Their photos, recordings, videos and notes go with them. Each bird lands at that trip's stop with the same name or within about 1,000 ft; if there isn't one, its stop is copied over (or pick a stop yourself). A species already logged at that stop is combined into one entry, counts added. Stops left with no birds are removed unless you turn that off. If either trip was already submitted to eBird, update the checklist there too.",
+        "Birds on the wrong trip: open the trip they're on, tap the ⋯ button and choose “Move Birds to Another Trip”. Check the birds to move (or Select All for a stop), choose the trip they belong on, and tap Move. Their photos, recordings, videos and notes go with them. Each bird lands at that trip's stop with the same name or within about 1,000 ft; if there isn't one, its stop is copied over (or pick a stop yourself). A species already logged at that stop is combined into one entry, counts added. Stops left with no birds are removed unless you turn that off. If either trip was already submitted to eBird, update the checklist there too.",
         "If you've logged the same outing twice (e.g. once manually and once via eBird import), use Settings > Advanced > Find & Combine Similar Trips to review same-day, same-location matches and merge them — every sighting and photo from each trip is kept, nothing is discarded."
       ]
     },
@@ -356,7 +360,7 @@ window.HELP_CONTENT = {
       "title": "Behavior Logging",
       "description": "Record detailed observations of bird behaviors — feeding, nesting, social interaction, and 11 other categories — for research and monthly challenges.",
       "details": [
-        "On the Log tab, tap the ••• button (top-left) and choose Behaviors, then use the Record tab: select a species, choose a behavior type, and describe what you observed.",
+        "On the Log tab, tap Behaviors in the row of buttons at the top, then use the Record tab: select a species, choose a behavior type, and describe what you observed.",
         "Use the built-in timer to record observation duration accurately.",
         "Behavior logs are independent of trips and automatically contribute to monthly “Behavior Observer”-style challenges.",
         "Review past entries on the History tab of the same screen (a save flips you there automatically)."
@@ -366,7 +370,7 @@ window.HELP_CONTENT = {
       "title": "Migration Tracking",
       "description": "Record migratory bird movements — status, direction, flock size, altitude, and season — for research and monthly challenges.",
       "details": [
-        "On the Log tab, tap the ••• button (top-left) and choose Migration, then use the Record tab: select a species and record its migration status (actively migrating, staging, arriving, departing, overwintering, at breeding grounds, or vagrant).",
+        "On the Log tab, tap Migration in the row of buttons at the top, then use the Record tab: select a species and record its migration status (actively migrating, staging, arriving, departing, overwintering, at breeding grounds, or vagrant).",
         "The app automatically detects the current season for context.",
         "Migration logs are independent of trips and contribute to monthly migration-tracking challenges.",
         "Review past entries on the History tab of the same screen."
@@ -388,19 +392,19 @@ window.HELP_CONTENT = {
       "description": "The Log tab separates regular birding-trip activity from focused research logs.",
       "details": [
         "Trip-based: Trip Logs, Trip Map, Life List, State Birds, Big Month, Photos — general birding activity that builds your Life List and can be shared / exported.",
-        "Standalone research logs: Behaviors and Migration (the ••• menu) — detailed scientific observations, independent of any trip, that feed the monthly research challenges."
+        "Standalone research logs: Behaviors and Migration (buttons at the top of the Log tab) — detailed scientific observations, independent of any trip, that feed the monthly research challenges."
       ]
     },
     {
       "title": "Life List",
       "description": "A record of every bird species you've marked as seen, across all your trips.",
       "details": [
-        "On the Log tab, choose Life List from the title menu.",
+        "On the Log tab, tap Life List at the top.",
         "Tap any bird's thumbnail to see a detailed species card with identification info and photo sourcing.",
         "Tap a bird entry to see the locations and dates you've spotted it, with a link back to the original trip log.",
         "The ••• button at the top right exports your full life list as a CSV (species, scientific name, first-seen date, sighting count).",
         "Compare with eBird (same ••• menu): pick your eBird Life List download (My eBird › Life List › Download) or full data export, and see three lists — birds on your app life list that aren't in the eBird file (tap one to see the trips it's logged on), birds in both that eBird doesn't count (slashes, “sp.”, hybrids, domestic types, non-established exotics), and countable eBird birds missing from the app. Matching uses the common name the way the Life List does, or the scientific name, so a species eBird has renamed still matches.",
-        "Photo Life List (same ••• menu): opens the Photos screen, which is also on the Log tab's title menu. Photographed is your photo life list: every species you have a photo of, with your own photo, the number of photos and when you first photographed it; tap one for its photos, and a photo to see it full size, where Open trip goes to its trip. The grid button shows every photo instead, and the arrows change the sort. No Photo lists each life bird with no photo on any sighting; tap one for its sightings. Planned Trips shows, for each trip that isn't finished, its birds with no photo anywhere, marking any that would be lifers; tap one to open its trip. Search works on all three.",
+        "Photo Life List (same ••• menu): opens the Photos screen, which is also a button at the top of the Log tab. Photographed is your photo life list: every species you have a photo of, with your own photo, the number of photos and when you first photographed it; tap one for its photos, and a photo to see it full size, where Open trip goes to its trip. The grid button shows every photo instead, and the arrows change the sort. No Photo lists each life bird with no photo on any sighting; tap one for its sightings. Planned Trips shows, for each trip that isn't finished, its birds with no photo anywhere, marking any that would be lifers; tap one to open its trip. Search works on all three.",
         "Needs a better photo: swipe left on a species in Photographed (or use the button at the top of its photos) to mark it. Marked species are listed first and stay marked until you clear them the same way. Your photo needs are these plus every life bird with no photo.",
         "Plan a Photo Trip (in No Photo, and under Needs a better photo): opens Plan a Trip on the Plan tab with every recently reported photo need selected. In Plan a Trip, “Select birds I need photos of” does the same; then Generate builds the plan around them. It uses the Plan tab's start location and time range, so widen those if nothing turns up.",
         "Find Bird Photos (the sparkle magnifier at the top of the Photos screen): looks through all of your iPhone photos, or one album, for birds — choose “Only photos since” to limit it to recent ones. Each bird found is named from an existing “Bird - <name>” tag or by the photo ID model, grouped by bird. Tap a photo to check the guess, pick another guess or search for the right bird, and see which trip it will go to. Confirm All under a group’s name accepts the bird for every photo in that group in one go (after one check), and Change Bird beside it renames every photo in it — pick from the AI’s other guesses for those photos or search all species — and Select picks any photos at once: Confirm, Ignore, or Change Bird for all of them. A renamed photo is tagged and matched to trips as its new bird, and one that already had another bird’s tag loses it (old album and keyword). Confirm tags the photo — it's added to a “Bird - Bald Eagle” album and, unless it's a Live Photo, saved with “Bird - Bald Eagle” in its keywords (Photos shows it as Edited; Revert removes the keyword) — and adds it to the trip where you marked that bird seen: on the photo's day, the trip stop nearest where it was taken, or failing that the nearest trip within 10 km. A trip that already has a photo of that bird is left alone. Confirmed and ignored photos are skipped next time; ••• › Ignored Photos brings ignored ones back.",
@@ -412,7 +416,7 @@ window.HELP_CONTENT = {
       "title": "Big Month",
       "description": "Automatically tracks unique species you've seen each calendar month, based on when you marked birds as seen in your trip logs.",
       "details": [
-        "On the Log tab, choose Big Month from the title menu.",
+        "On the Log tab, tap Big Month at the top.",
         "Each species counts once per month regardless of how many times you see it."
       ]
     },
@@ -420,7 +424,7 @@ window.HELP_CONTENT = {
       "title": "Photo Gallery",
       "description": "Organizes all photos attached to your bird sightings, browsable by species.",
       "details": [
-        "On the Log tab, choose Photos from the title menu.",
+        "On the Log tab, tap Photos at the top.",
         "Tap any photo to view it full-screen along with species, location, and trip details; swipe left / right to move through the set.",
         "Switch between grid and list layout, and use the sort control (the up / down arrows in the toolbar) to order photos by newest, oldest, species A–Z or Z–A, or by which species has the most photos. Your choice is remembered."
       ]
@@ -438,7 +442,7 @@ window.HELP_CONTENT = {
       "description": "Track your progress toward seeing every official state bird species from the eBird taxonomy.",
       "details": [
         "Set your home state first in Settings.",
-        "On the Log tab, choose State Birds from the title menu — seen birds are marked with a checkmark, unseen birds are grayed out.",
+        "On the Log tab, tap State at the top — seen birds are marked with a checkmark, unseen birds are grayed out.",
         "Filter to see only seen or only unseen birds."
       ]
     },
@@ -652,12 +656,12 @@ window.HELP_CONTENT = {
         {
           "id": "35",
           "question": "How do I log birds I've seen during my trip?",
-          "answer": "Open your active trip from Trip Logs, find the bird in your itinerary, and tap the checkbox next to it to mark it as seen. You can also add notes and the number of birds spotted. These sightings automatically appear in your Life List. You can also use the “Add Sighting” button in Trip Logs to log birds outside of planned trips."
+          "answer": "Open your active trip from Trip Logs, find the bird in your itinerary, and tap the checkbox next to it to mark it as seen. You can also add notes and the number of birds spotted. These sightings automatically appear in your Life List. You can also tap + Bird on the Now birding bar, or Add Bird at the top of the trip, to log a bird at the stop you're at."
         },
         {
           "id": "36",
           "question": "How do I use the Add Sighting feature?",
-          "answer": "Add Sighting lets you log birds you see outside your planned trips. From Trip Logs, tap “Add Sighting”, select the birds you spotted, then tap “Select on Map” to choose the exact location — tap anywhere on the map to set coordinates and give the location a name (e.g. “Central Park Lake” or “My Backyard”). Confirm to add the sighting to your current trip, or create a new one."
+          "answer": "On the Trips screen tap + › Add Bird Sighting, pick the birds and tap Add Selected Birds. If a trip is being logged they go to the stop you're at. If not, they're saved as a new trip at your current location; tap Change first to pick a spot on the map and name it (e.g. “My Backyard”). Tap Undo on the notice that follows to take them back out."
         },
         {
           "id": "37",
@@ -672,7 +676,7 @@ window.HELP_CONTENT = {
         {
           "id": "39",
           "question": "How do I view my birding locations on the Trip Map?",
-          "answer": "On the Log tab, choose Trip Map from the title menu and load the map to see all your logged birding locations as markers, with the number of birds logged shown per marker. Tap any trip in the list below the map to highlight just that trip's locations and zoom to its area."
+          "answer": "On the Log tab, tap Map at the top and load the map to see all your logged birding locations as markers, with the number of birds logged shown per marker. Tap any trip in the list below the map to highlight just that trip's locations and zoom to its area."
         },
         {
           "id": "40",
@@ -692,12 +696,12 @@ window.HELP_CONTENT = {
         {
           "id": "43",
           "question": "What is the State Goals feature?",
-          "answer": "State Goals tracks your progress toward seeing every official state bird from the eBird taxonomy. Set your home state in Settings, then on the Log tab choose State Birds from the title menu to see which you've spotted (checkmarked) and which remain, along with your overall completion percentage."
+          "answer": "State Goals tracks your progress toward seeing every official state bird from the eBird taxonomy. Set your home state in Settings, then on the Log tab tap State at the top to see which you've spotted (checkmarked) and which remain, along with your overall completion percentage."
         },
         {
           "id": "44",
           "question": "How are sound-identified birds added to my trip logs and life list?",
-          "answer": "Birds identified through sound detection are automatically added to a session trip log with the detection method, confidence score, and timestamp. When your session ends, you can merge these into an existing trip or keep them as their own trip. All sound-identified birds appear in your Life List and Big Month tracking like any other sighting."
+          "answer": "Birds identified through sound detection are automatically added to a session trip log with the detection method, confidence score, and timestamp. When a trip is being logged they go straight into it. Otherwise, when your session ends they're saved as their own trip (tap Undo on the notice to throw them away), or, if you have other trips in progress, you choose one to add them to. All sound-identified birds appear in your Life List and Big Month tracking like any other sighting."
         },
         {
           "id": "45",
@@ -707,22 +711,22 @@ window.HELP_CONTENT = {
         {
           "id": "46",
           "question": "What is the Trip Trail and how do I turn it on?",
-          "answer": "The Trip Trail is the GPS path you actually walk during a trip. It records automatically when you tap “Start Trip” on a saved trip and stops when you tap “Finish Trip”. View it later from the trip's detail screen via “View Trip Trail” — your path shows as a line, and any fleet nodes reporting a position during the trip show as pins. It's per-trip, unlike Log > Trip Map, which plots logged locations across all trips."
+          "answer": "The Trip Trail is the GPS path you actually walk during a trip. It records automatically when you tap “Start Trip” on a saved trip and stops when you tap “Finish Trip”. View it later from the trip's detail screen (⋯ menu › Trip Trail) — your path shows as a line, and any fleet nodes reporting a position during the trip show as pins. It's per-trip, unlike Log > Trip Map, which plots logged locations across all trips."
         },
         {
           "id": "47",
           "question": "How do I use Behavior Logging to record bird behaviors?",
-          "answer": "On the Log tab, tap the ••• button (top-left) and choose Behaviors, then use the Record tab. Select a species, choose from 14 behavior categories (Feeding, Nesting, Social Interaction, Territorial Display, Courtship, Foraging, Preening / Grooming, Flight Behavior, Vocalizing / Singing, Bathing, Roosting / Resting, Aggressive Behavior, Migration Movement, Other), describe what you observed, and record details like duration (using the built-in timer), number of birds, location, and weather. Behavior logs are independent of trips and automatically count toward monthly challenges. Review saved entries on that screen's History tab."
+          "answer": "On the Log tab, tap Behaviors in the row of buttons at the top, then use the Record tab. Select a species, choose from 14 behavior categories (Feeding, Nesting, Social Interaction, Territorial Display, Courtship, Foraging, Preening / Grooming, Flight Behavior, Vocalizing / Singing, Bathing, Roosting / Resting, Aggressive Behavior, Migration Movement, Other), describe what you observed, and record details like duration (using the built-in timer), number of birds, location, and weather. Behavior logs are independent of trips and automatically count toward monthly challenges. Review saved entries on that screen's History tab."
         },
         {
           "id": "48",
           "question": "How do I use Migration Tracking to record bird movements?",
-          "answer": "On the Log tab, tap the ••• button (top-left) and choose Migration, then use the Record tab. Select a species, record its migration status (Actively Migrating, Staging / Resting, Arriving, Departing, Overwintering, At Breeding Grounds, or Vagrant / Off-course), plus flock size, direction, altitude, and time of day. The app automatically detects the current season for context. Migration logs are independent of trips and count toward monthly challenges. Review saved entries on that screen's History tab."
+          "answer": "On the Log tab, tap Migration in the row of buttons at the top, then use the Record tab. Select a species, record its migration status (Actively Migrating, Staging / Resting, Arriving, Departing, Overwintering, At Breeding Grounds, or Vagrant / Off-course), plus flock size, direction, altitude, and time of day. The app automatically detects the current season for context. Migration logs are independent of trips and count toward monthly challenges. Review saved entries on that screen's History tab."
         },
         {
           "id": "49",
           "question": "How do I access and manage my Behavior and Migration logs?",
-          "answer": "On the Log tab, tap the ••• button (top-left) and choose Behaviors or Migration — these are separate from your regular trip logs. Each screen's History tab lists your recorded observations with species, details, timestamps, and location names; swipe a row to delete it."
+          "answer": "On the Log tab, tap Behaviors or Migration in the row of buttons at the top — these are separate from your regular trip logs. Each screen's History tab lists your recorded observations with species, details, timestamps, and location names; swipe a row to delete it."
         },
         {
           "id": "50",
@@ -812,7 +816,7 @@ window.HELP_CONTENT = {
         {
           "id": "67",
           "question": "How do I add inbox birds, photos or videos to a trip?",
-          "answer": "On the Trips screen, open the Import Trip menu and tap “Import from Inbox” (it shows only when something is waiting). It lists birds from a linked phone, camera node photos and camera node videos. Tick the ones you want, choose a trip — any trip, past or open, with the one from that day suggested — or New Trip, and optionally a stop. Left on “Where I was when found”, each goes to the stop you were at when it was found. A species already at that stop isn't added twice; its photos join the existing sighting. Camera node videos come in as “Unidentified” — tap the name in the trip to change it."
+          "answer": "On the Trips screen, tap + and choose “Import from Inbox” (it shows only when something is waiting). It lists birds from a linked phone, camera node photos and camera node videos. Tick the ones you want, choose a trip — any trip, past or open, with the one from that day suggested — or New Trip, and optionally a stop. Left on “Where I was when found”, each goes to the stop you were at when it was found. A species already at that stop isn't added twice; its photos join the existing sighting. Camera node videos come in as “Unidentified” — tap the name in the trip to change it."
         },
         {
           "id": "68",
@@ -872,7 +876,7 @@ window.HELP_CONTENT = {
         {
           "id": "78",
           "question": "How do I see which birds I have photos of, and which I still need?",
-          "answer": "Open Photos from the Log tab's title menu, or Life List › ••• › Photo Life List. Photographed is your photo life list: every species with a photo, how many photos and when you first photographed it. No Photo shows each life bird with no photo on any sighting. Planned Trips groups the birds on each trip that isn't finished yet, soonest first, and marks the ones that would be lifers. A photo counts if it's on any sighting of that species, on any trip."
+          "answer": "Open Photos from the buttons at the top of the Log tab, or Life List › ••• › Photo Life List. Photographed is your photo life list: every species with a photo, how many photos and when you first photographed it. No Photo shows each life bird with no photo on any sighting. Planned Trips groups the birds on each trip that isn't finished yet, soonest first, and marks the ones that would be lifers. A photo counts if it's on any sighting of that species, on any trip."
         },
         {
           "id": "79",
@@ -897,12 +901,12 @@ window.HELP_CONTENT = {
         {
           "id": "83",
           "question": "Can the app find the bird photos already in my iPhone Photos library?",
-          "answer": "Yes. Open Photos (Log tab title menu), tap the sparkle magnifier, choose All Photos or an album, and tap Find Bird Photos. It shows the birds it finds, named from an existing “Bird - <name>” tag or by the photo ID model. Check them, then Confirm one or many to tag them and add them to your trips, or Ignore the rest in bulk. Tagging puts the photo in a “Bird - <name>” album and, for still photos, adds “Bird - <name>” to its keywords as an edit you can revert in Photos. iOS asks once per batch to let the app change the photos. Apple doesn't let apps read or write the caption you type in Photos, so captions you've already added aren't seen — ignore those photos, or confirm them to add the album and keyword. A photo goes to the trip where you marked that bird seen on the same day (nearest stop), or the nearest such trip within 10 km, and only if that trip has no photo of the bird yet."
+          "answer": "Yes. Open Photos (a button at the top of the Log tab), tap the sparkle magnifier, choose All Photos or an album, and tap Find Bird Photos. It shows the birds it finds, named from an existing “Bird - <name>” tag or by the photo ID model. Check them, then Confirm one or many to tag them and add them to your trips, or Ignore the rest in bulk. Tagging puts the photo in a “Bird - <name>” album and, for still photos, adds “Bird - <name>” to its keywords as an edit you can revert in Photos. iOS asks once per batch to let the app change the photos. Apple doesn't let apps read or write the caption you type in Photos, so captions you've already added aren't seen — ignore those photos, or confirm them to add the album and keyword. A photo goes to the trip where you marked that bird seen on the same day (nearest stop), or the nearest such trip within 10 km, and only if that trip has no photo of the bird yet."
         },
         {
           "id": "84",
           "question": "How do I change the sort order on the Photos screen?",
-          "answer": "On the Log tab choose Photos from the title menu, stay on Photographed, then use the up / down arrows in the toolbar. You can sort by newest first, oldest first, species A–Z, species Z–A, or by which species has the most photos. Your choice is saved between visits. The button next to it switches between the species list and a grid of every photo."
+          "answer": "On the Log tab tap Photos at the top, stay on Photographed, then use the up / down arrows in the toolbar. You can sort by newest first, oldest first, species A–Z, species Z–A, or by which species has the most photos. Your choice is saved between visits. The button next to it switches between the species list and a grid of every photo."
         },
         {
           "id": "85",
