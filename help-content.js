@@ -207,6 +207,7 @@ window.HELP_CONTENT = {
         "Spoken alerts (Settings › App Settings › Spoken Alerts): the Scope Display says each new bird, with where it is from where the scope points — “Possible Sora, heard. About 40 degrees right.” Choose Trip targets & unusual birds (the default), Every new species, or Off. In Driving mode, directions are from the way the car is heading instead, and the display doesn't take over the screen with a full-screen card.",
         "Keep it on the dash: in the car the display sits on the dashboard; at a blind or tower it rides on the scope. It speaks and listens the same way in both.",
         "Voice commands (Settings › App Settings › Voice Commands, off by default): start every command with “Peregrine”. Say “Peregrine, three Ruddy Ducks”, “Peregrine, two more Mallards”, “Peregrine, Red-tailed Hawk, flyover” (also heard, male, female, juvenile, immature, a pair), “Peregrine, mark” (add a note after it), “Peregrine, saw it”, “Peregrine, undo”, “Peregrine, I'm here”, “Peregrine, new location” or “Peregrine, start a drive” (starts a new trip in Driving mode, or puts the trip you're logging into Driving mode). The display answers out loud, and asks “Greater or Lesser Yellowlegs?” when a name fits more than one bird — just say the word that differs. Speech without “Peregrine” at the start is ignored. “Peregrine Falcon” logs a Peregrine Falcon.",
+        "Talking it through: you can also speak in sentences. “Peregrine, I think I saw a Blue Jay” isn't logged straight away: Peregrine says how likely it is here from eBird reports in the last 2 weeks within 50 km (“Blue Jay hasn't been reported within 50 km lately. Steller's Jay has. Which should I log?”), then logs what you choose. “Peregrine, small black, white and gray bird on a fence” gets up to three likely birds reported nearby to choose from. While Peregrine is waiting for your answer you don't need to say “Peregrine”: say a name, “the first one”, yes or no, or “cancel”. If no trip is being logged it asks whether to start a new trip or add to the trip you were on in the last 12 hours. “Peregrine, I saw a Blue Jay” still logs at once. With Apple Intelligence and Smart Assistant on, Peregrine also understands looser wording, picks birds from descriptions more cleverly, and answers questions like “Peregrine, what owls are around here?”",
         "How it listens: during a Sound ID session the display's microphone streams to the app, and the app recognises speech on the iPhone from that audio, on the device. With no session running the display's mic doesn't stream, so voice commands don't hear it: start a session first (say “Start Sound ID in Peregrine Planner” to Siri), or turn on Phone Mic Fallback, which can interrupt Merlin. While you're speaking, the display's audio reaches Sound ID as silence, so your voice isn't identified as a bird. It needs Speech Recognition permission (asked when you turn Voice Commands on). Bird names are matched against the trip's targets first, then birds reported nearby, then every species.",
         "Buttons on the display: Mark, Saw it and Undo, and long-press a target box to add one to its count — see “Scope Display”.",
         "Marks: each Mark is saved on the trip with the time, place and the way the scope pointed. The trip's Marks section shows them with the birds logged within a minute, and a note field to fill in what it was later.",
@@ -214,7 +215,7 @@ window.HELP_CONTENT = {
         "Live Activity: while a trip is being logged, the Lock Screen and Dynamic Island show the stop, species count, time, the last three birds and the last spoken reply, with Mark and Saw it buttons.",
         "No display with you? “Speak From Phone Without a Display” (Settings › App Settings, off by default) speaks spoken alerts through the phone instead — this can interrupt Merlin.",
         "Phone Mic Fallback (Settings › App Settings, under Voice Commands; off by default): voice commands listen on the iPhone's own mic when no Scope Display has been heard for 5 seconds, and the replies are spoken from the phone. Choose While Driving or Always. While Driving counts as driving when the trip or stop you're logging is in Driving mode, when GPS shows car speed, or when iOS's motion detection says you're in a car (it asks for Motion & Fitness access); it stays on for 3 minutes after the last sign, so stop lights don't turn it off. When the display is heard again, listening moves back to it. A car's Bluetooth or CarPlay mic can be used. If Sound detection is already listening on the phone mic, voice commands share it and that audio reaches Sound ID as silence while you speak.",
-        "Phone Mic Fallback and Merlin: two apps can't reliably record at once, so expect Merlin to stop while the fallback listens. The status line under the setting (and on the Sound detection screen) says what it's doing: listening and on which mic, using the display, waiting for driving, or what's stopping it — such as microphone permission, or no trip being logged. Open the app before you set off: iOS may not let it start the mic from the background. Birds are only logged while a trip is being logged, so say “Peregrine, start a drive” first if you haven't started one."
+        "Phone Mic Fallback and Merlin: two apps can't reliably record at once, so expect Merlin to stop while the fallback listens. The status line under the setting (and on the Sound detection screen) says what it's doing: listening and on which mic, using the display, waiting for driving, or what's stopping it — such as microphone permission, or no trip being logged. Open the app before you set off: iOS may not let it start the mic from the background. If no trip is being logged when you name a bird, Peregrine asks whether to start a new trip or add to a recent one; “Peregrine, start a drive” starts one in Driving mode."
       ]
     },
     {
@@ -1130,116 +1131,126 @@ window.HELP_CONTENT = {
         },
         {
           "id": "128",
+          "question": "Can I talk to Peregrine in sentences, like “I think I saw a Blue Jay”?",
+          "answer": "Yes. Start with “Peregrine” as usual. When you sound unsure (“I think I saw”, “maybe”, “could that be”, “is a … likely here”), Peregrine tells you whether eBird has reports of it within 50 km in the last 2 weeks, names nearby birds it's often confused with, and asks which to log. Describe a bird you can't name (“small brown streaky bird in the grass”) and it offers up to three likely birds. Answer without “Peregrine” within about 15 seconds: a name, “the first one”, yes, no, or “cancel”. Nothing is logged without your answer, and “Peregrine, undo” takes back the last bird. eBird reports need a signal; with none, Peregrine just asks “Log Blue Jay?”."
+        },
+        {
+          "id": "129",
+          "question": "Why does Peregrine understand more on one of my phones?",
+          "answer": "Looser wording, smarter picks from descriptions and spoken answers to questions use Apple Intelligence, on iPhones that have it with Smart Assistant on (Settings › App Settings). Other phones use built-in rules that handle the usual sentences — “I think I saw…”, “I saw…”, descriptions with colours and sizes — but not open questions."
+        },
+        {
+          "id": "130",
           "question": "How do I record night flight calls?",
           "answer": "Use a camping-security node with an SD card. Open it from the Camera Console (Mic Array tab › Camera) and turn on Night Listening; the phone sends tonight's window (30 minutes after sunset to 30 minutes before sunrise) and the time. The node records short clips of flight calls on its own all night. In the morning open Night Calls from the moon button on the Camera Console, download the clips, review BirdNET's guesses, and tap “Log this night as a trip”."
         },
         {
-          "id": "129",
+          "id": "131",
           "question": "Why are most of my night clips insects or “Unknown”?",
           "answer": "BirdNET recognises the flight calls of only some species, so many real calls stay “Unknown – low band” or “high band” for you to label. Insects, rain and wind make most false clips: mark them Not a bird, and if more than half of what you review isn't a bird, raise the node's trigger level (Camera Console › node › Night Listening). The node also raises its own level when more than its per-minute limit fire."
         },
         {
-          "id": "130",
+          "id": "132",
           "question": "Does the Scope Display work without the phone?",
           "answer": "Partly. Hold to talk (straight from the display to a security node's speaker) and camera snapshots (fetched straight from each node) keep working with the phone off. Bird cards and stop maps already on the display's SD card open with no phone, and trip checks, Start trip and I'm here made on the display are saved and sent to the phone later. Merlin's birds come from the iPhone over Bluetooth, so they need the phone nearby but not the Peregrine app. Detections, cards not yet on the SD card, radar targets, fleet status, presence alerts and the siren are relayed by the app, so they need it running — in the foreground, or in the background during a node listening session."
         },
         {
-          "id": "131",
+          "id": "133",
           "question": "What is Node Mode, and why don't I see it on my camera node?",
           "answer": "Node Mode only appears on a camera node built with a presence sensor and a speaker — a “camping/home security” hardware variant, not the standard camera node. If your build doesn't have those parts, the app has no Node Mode control to show, and everything else about that node works exactly as an ordinary camera node. On a qualifying node, Node Mode is on its card in the Mic Array tab's Camera screen: Birding (an ordinary camera node), Camping Security (unattended monitoring in the field, with an on-device Automatic Alarm toggle), or Home Security (reports to Home Assistant)."
         },
         {
-          "id": "132",
+          "id": "134",
           "question": "What's the difference between Automatic Alarm and the Sound Alarm button?",
           "answer": "Sound Alarm is a manual button on the node's card — tap it any time, in any Node Mode, to sound the siren immediately (e.g. to test it or to deliberately warn something off). Automatic Alarm is a separate toggle that only exists in Camping Security mode; when it's on, the node sounds the siren on its own the instant its presence sensor fires, with no app involvement at all. It's off by default and meant only for a genuinely isolated site — leave it off around other campers, since an unconditional automatic siren is a real nuisance risk. Either way, the node stops the tone on its own after a short time."
         },
         {
-          "id": "133",
+          "id": "135",
           "question": "How do presence alerts work, and why didn't I get one?",
           "answer": "A security-capable camera node alerts your phone when its presence sensor detects someone — but only while that node is in Camping Security or Home Security mode (Birding just logs it in Recent Activity), only while Presence Alerts is on, and at most once per node every 30 seconds. With the app open you get a full-screen alert with the node's picture and Hold to talk / Sound siren / View live; in the background, a notification. The app has to be running and connected to the node to hear the detection at all — if iOS has suspended it, nothing arrives. With the app closed, use Home Assistant's own notifications in Home Security mode."
         },
         {
-          "id": "134",
+          "id": "136",
           "question": "Can a security node tell which way someone is walking and how fast?",
           "answer": "Partly. The node's radar measures movement toward or away from it, so you'll see “Approaching” or “Moving away” with a speed in mph, “Standing still”, or “Moving across” for someone who's moving but not getting closer or farther. It can't tell a compass direction of travel, and someone walking straight across in front of it has almost no speed toward or away from it, so it shows no speed for them. A C4001 sensor reports speed but not which way."
         },
         {
-          "id": "135",
+          "id": "137",
           "question": "Why does a security node show presence when no one is there?",
           "answer": "Usually one of three things. 1) The radar sees through interior walls — set the node's Detection range (on its Camera Console page) to the far edge of the area you actually want watched. 2) Something that moves now and then — a fan, an HVAC vent, curtains in a draft, a pet — is inside that range; aim the node away from it or set the range just short of it. 3) “Clearing…” right after someone leaves is the sensor counting down before it reports clear (set with Clear after); it doesn't send alerts. If it persists, Field Debug's log shows the distance of every detection — something that keeps coming back at exactly the same distance is a fixed object, not a person."
         },
         {
-          "id": "136",
+          "id": "138",
           "question": "What does “Clearing…” mean on a security node?",
           "answer": "The sensor has lost whoever it was tracking and is counting down before it reports the area clear — how long is the node's “Clear after” setting (5 seconds by default, C4002 only). Nothing is actually being detected then, so it doesn't alert, photograph, or sound the siren during that time."
         },
         {
-          "id": "137",
+          "id": "139",
           "question": "How does “speak through the node” work?",
           "answer": "On a security-capable camera node's page in the Camera Console (or right on a presence alert), hold the “Hold to talk” button and talk — your phone's microphone streams live to the node's speaker for as long as you hold it, and stops the moment you release. It works in any Node Mode and is a more direct, human alternative to sounding an automatic siren."
         },
         {
-          "id": "138",
+          "id": "140",
           "question": "How do I connect a camera node to Home Assistant?",
           "answer": "Set that node's Node Mode to Home Security, then open its “Home Assistant” row on the Camera screen and enter your MQTT broker's host, port, and username/password if your setup needs them. Once it connects, the node automatically adds a presence sensor, a Sound Alarm button, and a camera on/off switch to Home Assistant — no YAML needed for those three. The one exception is the live camera image itself: add a one-time manual YAML `generic` camera entry pointing at the node's own snapshot address, the same approach this app's Feeder Cam Mode already uses, since Home Assistant's automatic setup can't discover a camera feed that way."
         },
         {
-          "id": "139",
+          "id": "141",
           "question": "In Home Security mode, why is there no Automatic Alarm toggle?",
           "answer": "That decision is meant to live in Home Assistant instead, once the node is connected there — a Home Assistant automation can factor in things the node itself can't, like whether anyone's phone shows home, whether your house alarm panel is armed, or the time of day, and call the node's Sound Alarm button only when all of that lines up. Camping Security mode keeps its own on-device Automatic Alarm toggle specifically because a genuinely isolated campsite has no Home Assistant to delegate that decision to."
         },
         {
-          "id": "140",
+          "id": "142",
           "question": "How do I check off trip targets on the Scope Display?",
           "answer": "Start the trip on the phone (Start Trip, or I'm here at a stop), then open the display's Birds tab › Targets. It lists the trip's birds for where you are now with “n of N seen”; tap a box to check one off, or tap the name to open its card and “Seen it — check off here”. Sound ID checks birds off by itself as it hears them. Checks made on the display are saved on it and reach the phone whenever it's in range, even after the display has been turned off."
         },
         {
-          "id": "141",
+          "id": "143",
           "question": "How do I load bird cards onto the Scope Display's SD card?",
           "answer": "Put a microSD card in the display. While the phone has internet, open the display's node in Mic Array › Fleet › “Bird cards on the display”, pick the Area (where you are now, the Plan screen's search area, or a planned trip) and the radius, and tap “Load bird cards for this area”. Keep the app open and the phone online until it says Done — about 1–2 seconds per card. After that, tapping a bird on the display opens its card instantly with no phone signal. Cards that couldn't be loaded are counted; load again to retry them."
         },
         {
-          "id": "142",
+          "id": "144",
           "question": "How do I see a map of a trip stop on the Scope Display?",
           "answer": "Open the display's Birds tab › Trip › “Map & trip stops”, tap Trips and tap a stop. Use ◀ ▶ to flip through the trip's stops, drag to move around, and + / − to zoom (from the whole 4 × 5 km map down to 250 m across the screen). Map / Satellite switches the style. The trip needs Maps turned on (on the display's Trips screen, or in the app under the display's node › Trip maps on the display), and its maps need to have reached the display — see the % on the Trips screen."
         },
         {
-          "id": "143",
+          "id": "145",
           "question": "Why does a stop map on the Scope Display say it isn't ready, or stay at 0%?",
           "answer": "Maps are made on the phone, while it has internet, and copied to the display while the Peregrine app is open (in front) and the display is connected — about 10 minutes a stop for both map styles. Check that Maps is turned on for that trip, open the app and leave it in front, and leave the display alone for a while: downloads pause while you're touching it. A stop map the phone hasn't made yet says so."
         },
         {
-          "id": "144",
+          "id": "146",
           "question": "Why doesn't my position show on the Scope Display's map?",
           "answer": "Your position is only sent while a trip is being logged — tap Start trip (or I'm here at a stop) on the display's Trips screen or in the app. It keeps updating with the phone locked. If the dot is grey, the last position is old; if the line says “off map”, you're outside the 4 × 5 km map. Settings › Trip GPS Updates sets how often the phone checks — a longer interval saves battery but the dot moves less often."
         },
         {
-          "id": "145",
+          "id": "147",
           "question": "What does Settings › Trip GPS Updates do?",
           "answer": "It sets how often the phone checks where you are while a trip records its path or the Scope Display shows where you are: every second (most accurate, most battery), or every 10 s, 30 s, 1 or 2 minutes, with the GPS resting in between to save battery. Trip recording keeps going with the phone locked; iOS shows the blue location indicator while it does."
         },
         {
-          "id": "146",
+          "id": "148",
           "question": "How do I look up a bird card on the Scope Display?",
           "answer": "Open the Birds tab › Cards. It lists every card saved on the display's SD card; tap the search box and type part of the bird's name (common or scientific) to narrow it down, then tap the bird. It works with no phone. If you don't know the name, tap Filter next to the search box and pick a size and the colors you saw — only birds with all of those colors stay in the list. A bird that isn't in the list hasn't been saved yet — load cards for your area from the phone first (Mic Array › Fleet › the display's node › Bird cards on the display), or tap the bird in Heard or Targets while the phone is connected."
         },
         {
-          "id": "147",
+          "id": "149",
           "question": "Can two displays both show Merlin's birds?",
           "answer": "Yes. With two displays linked, the app has one read Merlin's notifications, and that one sends each bird through the app to the other. It chooses a display that's receiving notifications, so pair at least one, and update both displays' firmware. If the app is paused in the background each display reads for itself, and each may miss the odd bird."
         },
         {
-          "id": "148",
+          "id": "150",
           "question": "How do I see Merlin's birds on the Scope Display?",
           "answer": "Pair the display with your iPhone once: Settings › Bluetooth › tap PPScope › allow notifications (if PPScope isn't listed, connect to it once with a Bluetooth app such as nRF Connect, then tap it under My Devices). The display's Session tab should say “receiving”. Then run Merlin's Sound ID in the background — phone locked or another app open — and each bird it identifies appears in the display's Heard list tagged MERLIN. When Merlin hears several birds at once, each becomes its own entry."
         },
         {
-          "id": "149",
+          "id": "151",
           "question": "Why do Merlin's notifications disappear from my phone when the Scope Display is connected?",
           "answer": "The display clears them on purpose. Merlin keeps one notification and rewrites it for each new bird, and iOS doesn't tell Bluetooth accessories about the rewrite — so without clearing, the display would only ever see Merlin's first bird. Once the display has read a Merlin notification it clears it, and Merlin posts a fresh one for the next bird. Your birds are still in Merlin's own list. Other apps' notifications are never touched."
         },
         {
-          "id": "150",
+          "id": "152",
           "question": "Merlin shows birds on my phone, but none reach the Scope Display. What should I check?",
           "answer": "1) The display's Session tab should say “receiving”; if it says not paired or not allowed, pair it (Settings › Bluetooth › PPScope › allow notifications). 2) Merlin must post real notifications: keep it running in the background (phone locked or another app open) and make sure Merlin's notifications are allowed in iPhone Settings › Notifications. Birds Merlin shows on its own screen while it's open aren't notifications. 3) The Session tab's notification count should rise when any app notifies — if it never does, tap “Forget iPhone pairing”, forget PPScope on the iPhone too, and pair again."
         }
@@ -1249,37 +1260,37 @@ window.HELP_CONTENT = {
       "name": "Settings & app basics",
       "faqs": [
         {
-          "id": "151",
+          "id": "153",
           "question": "How do I search Help & Info, and what does “Enhanced by Apple Intelligence” mean?",
           "answer": "Use the search box at the top of Help & Info to instantly find matching guide sections and FAQ answers by keyword — this always works, no AI involved. On devices with Apple Intelligence available and turned on, an “Ask a question about using this app” button also appears, opening a chat where you can ask in plain language (e.g. “how do I export my trip data?”) and get an answer grounded in this same Help & Info content. The AI Bird ID Assistant (Identify > Ask) works the same way for bird questions: when Apple Intelligence is available, its answers are tagged “Enhanced by Apple Intelligence”; otherwise it automatically falls back to the app's built-in bird database. You can turn the smart assistant off in Settings if you'd rather it always use the built-in database."
         },
         {
-          "id": "152",
+          "id": "154",
           "question": "What are the notification settings for?",
           "answer": "The “Bird Detection Alerts” toggle in Settings controls whether the app posts a notification when a species is detected during a Sound session, showing the species name and confidence percentage."
         },
         {
-          "id": "153",
+          "id": "155",
           "question": "How do I set my home state and why does it matter?",
           "answer": "Set your home state in Settings. It's used by the State Birds Goals feature to filter the official state bird checklist, and by Learn About Birds as a fallback source of local species when eBird observation data isn't available for your exact location."
         },
         {
-          "id": "154",
+          "id": "156",
           "question": "What is “Auto-Remove Unseen Birds”?",
           "answer": "A toggle in Settings. When on, marking a trip complete automatically removes any birds in that trip you never marked as seen, so a completed trip reflects only what you actually observed. When off, unseen birds stay in the completed trip."
         },
         {
-          "id": "155",
+          "id": "157",
           "question": "What does “Re-check for Previous App Data” do?",
           "answer": "It's in Settings > Advanced, and only appears if data from an earlier version of the app is detected on the device. Tapping it re-offers the one-time import prompt for that older data; force-quit and reopen the app to see the prompt again."
         },
         {
-          "id": "156",
+          "id": "158",
           "question": "How do I report a bug or suggest a feature?",
           "answer": "Open Help & Info from the gear button at the top-right of any tab and choose Contact Support. Fill out the form and it opens your email app with a message to peregrineplanner@gmail.com ready to send. The same form on the support website works the same way."
         },
         {
-          "id": "157",
+          "id": "159",
           "question": "How can I support the app?",
           "answer": "The app includes an optional tip jar where you can support ongoing development. Access it from Settings under “Support the App”."
         }
