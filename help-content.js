@@ -642,12 +642,12 @@ window.HELP_CONTENT = {
         {
           "id": "33",
           "question": "What types of questions can I ask the AI Bird ID Assistant?",
-          "answer": "The assistant handles species identification (“What does a Robin look like?”), species comparisons (“What's the difference between Cooper's Hawk and Sharp-shinned Hawk?”), habitat questions (“Where do Cardinals live?”), behavioral questions (“How do woodpeckers behave?”), and general questions about bird sounds. It draws on a local database of ~1,300 North American and European species. For best results, be specific in your questions."
+          "answer": "The assistant handles species identification (“What does a Robin look like?”), species comparisons (“What's the difference between Cooper's Hawk and Sharp-shinned Hawk?”), habitat questions (“Where do Cardinals live?”), behavioral questions (“How do woodpeckers behave?”), and general questions about bird sounds. It draws on a local database of about 1,800 North American, Costa Rican, and European species. For best results, be specific in your questions."
         },
         {
           "id": "34",
           "question": "What is the AI Bird ID Assistant's knowledge based on?",
-          "answer": "The assistant draws on a local database of roughly 1,300 North American and European bird species (identification features, size, habitat, behavior, similar species) plus optional Wikipedia summaries, and can answer questions about your own trip logs (“Have I seen a Painted Bunting?”). It does not currently cross-reference real-time eBird sightings for “birds near me” style questions — for local sighting data, use the Plan tab or Species Map instead. On Apple Intelligence-capable devices its answers are more natural and tagged “Enhanced by Apple Intelligence”; otherwise it automatically uses the built-in bird database."
+          "answer": "The assistant draws on a local database of about 1,800 North American, Costa Rican, and European bird species (identification features, size, habitat, behavior, similar species) plus optional Wikipedia summaries, and can answer questions about your own trip logs (“Have I seen a Painted Bunting?”). It does not currently cross-reference real-time eBird sightings for “birds near me” style questions — for local sighting data, use the Plan tab or Species Map instead. On Apple Intelligence-capable devices its answers are more natural and tagged “Enhanced by Apple Intelligence”; otherwise it automatically uses the built-in bird database."
         }
       ]
     },
@@ -912,7 +912,7 @@ window.HELP_CONTENT = {
         {
           "id": "85",
           "question": "What are the bird thumbnail images and bird cards?",
-          "answer": "Peregrine Planner shows small thumbnail images next to bird names throughout the app, sourced from iNaturalist.org (cached for offline viewing). Tap the photo to open the bird's card: a full-size image with attribution, and — for the roughly 1,200 species in the app's bundled database — size, distinguishing field marks, habitat, behavior, seasonal patterns, and similar (confusion) species, plus quick links to eBird, Wikipedia, and iNaturalist. A few very recently renamed or split species, and any bird not yet in the database, show the photo and links only."
+          "answer": "Peregrine Planner shows small thumbnail images next to bird names throughout the app, sourced from iNaturalist.org (cached for offline viewing). Tap the photo to open the bird's card: a full-size image with attribution, and — for the roughly 1,800 species in the app's bundled database (North America, Costa Rica, and Europe) — size, distinguishing field marks, habitat, behavior, seasonal patterns, and similar (confusion) species, plus quick links to eBird, Wikipedia, and iNaturalist. A few very recently renamed or split species, and any bird not yet in the database, show the photo and links only."
         },
         {
           "id": "86",
